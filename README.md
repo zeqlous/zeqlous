@@ -1,16 +1,18 @@
-## Hi there 👋
+# Aiden Oltman ───★
 
-<!--
-**zeqlous/zeqlous** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Software Engineering Student @ UNL 
 
-Here are some ideas to get you started:
+--- ABOUT ME ---
+* Major: Software Engineering (UNL '29)
+* Focus: Web Apps, Backend & Data Systems
+* Experience in designing, programming and compiling standalone apps
+* [Portfolio site in progress]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+--- TECH STACK ---
+* Languages: Java // Python // JavaScript // SQL // HTML/CSS
+* Tools: Git // MySQL // Firebase // Kivy // REST APIs
+
+--- FEATURED PROJECTS ---
+* Cork Board Web App (In Progress) :: Dynamic real-time sync tool using JavaScript & Firebase.
+* Apex Pack Simulator :: Browser-based loot distribution algorithm built with core JS.
+* US Weather Data Tracker (On school acc) :: Python & Kivy app processing atmospheric data via REST API and MySQL.
