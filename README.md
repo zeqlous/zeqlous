@@ -29,7 +29,7 @@ Multiscreen Kivy dashboard aggregating NASA EONET and OpenAQ data into a 9-table
 `Java` `Maven` `JUnit`
 Rule-based validation engine that checks burn plans against weather thresholds; achieved 100% statement coverage across 14 JUnit test classes. *(University team project — private repo.)*
 
-### [Pack-Opener — Weighted Drop Simulator](https://github.com/zeqlous/Pack-Opener)
+### [Pack-Opener — Weighted Drop Engine](https://github.com/zeqlous/Pack-Opener)
 `JavaScript` `HTML5` `CSS3` `GitHub Pages`
 Browser-based loot pack simulation engine modeling weighted probability drops across item rarity tiers with real-time inventory state tracking.
 
