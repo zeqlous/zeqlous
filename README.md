@@ -11,9 +11,9 @@
 
 ## Tech Stack
 
-**Languages:** Java, TypeScript, JavaScript (ES6+), Python, SQL, HTML/CSS
-**Web & Databases:** React, Firebase Firestore, MySQL, SQLAlchemy, REST APIs, Vite, Kivy
-**Tools & CI/CD:** Git, GitHub Actions, Maven, JUnit, Object-Oriented Design
+* **Languages:** Java, TypeScript, JavaScript (ES6+), Python, SQL, HTML/CSS
+* **Web & Databases:** React, Firebase Firestore, MySQL, SQLAlchemy, REST APIs, Vite, Kivy
+* **Tools & CI/CD:** Git, GitHub Actions, Maven, JUnit, Object-Oriented Design
 
 ## Featured Projects
 
