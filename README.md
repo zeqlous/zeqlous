@@ -2,43 +2,50 @@
 
 ### Software Engineering Student @ University of Nebraska-Lincoln ('29)
 
-## About Me
+I like building web apps that are accessible and easy to use. I'm looking for software engineering internships.
 
-- 🎓 B.S. Software Engineering, University of Nebraska-Lincoln (GPA: 3.73)
-- 💻 Focus: full-stack web development, backend engineering, and data systems
-- 🤖 I build with Claude Code, and rely on tests, CI, and code review to check what ships
-- 🛠️ Experience with relational and NoSQL databases, REST APIs, rule-based engines, unit testing, and CI/CD pipelines
-- 📚 Relevant coursework: Data Structures & Algorithms, Object-Oriented Programming (Java), Web Development, Relational Databases & SQL, Software Engineering Fundamentals
-
-## Tech Stack
-
-- **Languages:** Java, TypeScript, Python, JavaScript, SQL, HTML/CSS
-- **Frameworks & Databases:** React, Kivy, MySQL, Firebase (Firestore, Auth, security rules)
-- **Tools & Practices:** Git, GitHub Actions (CI/CD), Claude Code, Maven, JUnit, Vitest, Object-Oriented Design
+📫 [aidenoltman@gmail.com](mailto:aidenoltman@gmail.com) · [LinkedIn](https://linkedin.com/in/aidenoltman)
 
 ## Featured Projects
 
-### [Cork](https://github.com/zeqlous/Cork)
-`TypeScript` `React` `Firebase` `Vite` `Vitest` `GitHub Actions`
-Real-time community bulletin board, rebuilt from vanilla JS. Includes live sync, server-enforced security rules and rate limiting, search and filtering, and a pipeline that lints, tests, and builds before deploying. [Live demo](https://zeqlous.github.io/Cork/)
+### [DoSomething: Volunteer Sign-Up App](https://github.com/zeqlous/DoSomething)
+`Angular 21` `TypeScript` `GitHub Actions` · **[Live site](https://zeqlous.github.io/DoSomething/)**
+
+A prototype where Lincoln residents find volunteer shifts and keep them in one schedule. I led the team of 4 and was its top contributor.
+- Search and filters, a month calendar, accounts, and shift and hour tracking
+- Keyboard navigation, dialog focus control, screen-reader labels, and reduced-motion support
+- Runs entirely in the browser, with a simulated backend and sample events
+
+### [Cork: Real-Time Community Board](https://github.com/zeqlous/Cork)
+`React 19` `TypeScript` `Firebase` `Vite` `Vitest` `GitHub Actions` · **[Live demo](https://zeqlous.github.io/Cork/)**
+
+A bulletin board where new posts show up live for every visitor. I rebuilt it from a vanilla JavaScript version.
+- Firestore security rules validate every post, limit how often each user can post, and let only owners delete
+- 49 unit and component tests
+- Linting, tests, type checks, and a build must all pass before each deploy
 
 ### [Apex Pack Simulator](https://github.com/zeqlous/Pack-Opener)
-`JavaScript` `HTML5` `CSS3` `Web Audio API`
-Simulates pack openings and collection events, and estimates event costs using exact odds and Monte Carlo simulations of up to 200k players. Built with keyboard and screen-reader support. [Live demo](https://zeqlous.github.io/Pack-Opener/)
+`JavaScript` `HTML/CSS` `Web Audio API` · **[Live demo](https://zeqlous.github.io/Pack-Opener/)**
 
-### Burn Plan Evaluator App
-`Java` `Maven` `JUnit`
-Rule-based engine that validates burn plans against 10+ weather and safety constraints; JUnit suite designed with category-partition testing and 100% statement coverage. *(University team project of 6, private repo.)*
+Shows what a collection event in Apex Legends really costs before you spend. Fan-made and not affiliated with EA or Respawn.
+- Calculates exact odds, and can simulate up to 200,000 players to compare
+- Keyboard and screen-reader support, with no frameworks or build step
 
 ### EcoGuardian: Environmental Monitoring System
-`Python` `Kivy` `MySQL` `REST APIs`
-4-module Kivy app that loads NASA EONET and OpenAQ data into a 9-table MySQL schema and computes a 0–100 environmental health score. *(University team project of 4, private repo.)*
+`Python` `Kivy` `MySQL` `REST APIs` · *Team of 4, private repo*
 
-## Certifications
+An app that loads NASA EONET and OpenAQ data into a 9-table MySQL schema and computes a 0-100 environmental health score. The team was split on how to structure the code, so we agreed on a separate-module design and integrated all 4 parts into one app.
 
-- Programming with JavaScript, Meta (Coursera), Sep 2026
-- Crash Course on Python, Google (Coursera), Jan 2026
+## Tech Stack
 
----
+- **Languages:** TypeScript, JavaScript, Java, Python, SQL, HTML/CSS
+- **Frameworks & Databases:** React, Angular, Kivy, Firebase (Firestore, Auth, Security Rules), MySQL
+- **Tools & Practices:** Git, GitHub Actions (CI/CD), Vite, Vitest, JUnit, Claude Code
 
-📫 aidenoltman@gmail.com · [LinkedIn](https://linkedin.com/in/aidenoltman)
+**How I use AI:** I build with Claude Code. I give it written project rules, and I rely on tests, CI, and code review to check what ships.
+
+## Education & Certifications
+
+- **B.S. Software Engineering**, University of Nebraska-Lincoln, May 2029 (GPA: 3.675)
+- **Programming with JavaScript**, Meta (Coursera), Sep 2026
+- **Crash Course on Python**, Google (Coursera), Jan 2026
